@@ -1,0 +1,77 @@
+body{
+    background-color:pink ;
+    display: flex; 
+    align-items: center;
+    padding: 20px;
+
+    height: max-content;
+    width: max-content;
+    
+}
+
+h2{
+    color: black;
+}
+
+
+.Timer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    border: 1px solid rgba(51, 51, 51, 0.342) ;
+    font-weight: bold;
+    border-radius: 5px;
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.548) 5%, rgba(241, 165, 165, 0.425) 10%, rgba(255, 255, 255, 0.548) 95%);
+    padding: 10px;
+}
+
+.ButtonTimers {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid rgba(51, 51, 51, 0.342) ;
+    font-weight: bold;
+    border-radius: 100%;
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.548) 5%, rgba(241, 165, 165, 0.425) 10%, rgba(255, 255, 255, 0.548) 95%);
+    padding: 10px;
+    width: 40px;
+    right: 0;
+
+    
+}
+
+.controls button{
+    background-color: rgba(255, 255, 255, 0.534);
+
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    margin-top: 5px;
+}
+
+.controls button:active {
+    background-color: rgba(226, 127, 127, 0.534);
+
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    margin-top: 5px;
+}
+
+.Pomodoro button {
+    background-color: rgba(255, 255, 255, 0.534);
+
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    margin: 2px;
+    margin-top: 5px;
+
+}
+
+
